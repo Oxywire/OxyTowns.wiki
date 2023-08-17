@@ -1,4 +1,3 @@
-# Installing Kingdoms
 Make sure to not skip any steps to successfully install the Kingdoms plugin.
 
 ## Dependencies
