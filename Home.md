@@ -1,0 +1,4 @@
+# Intro
+Kingdoms is a modern chunk-based, land-claiming plugin for Minecraft servers. Players can create a so-called town. This town allows players to claim multiple chunks and protects them from other players. You can also add other players to your town. Each town has a mayor and other players can be assigned multiple different ranks within the town. Each rank has its own unique set of permissions that the mayor can configure to their liking. There are a bunch of additional settings that give you control over your town such as town toggles, permissions, upgrades, vaults, and more... 
+
+We made this plugin with the intention to write a more modern and unique solution than most of the plugins out there. We tried to make it as easy as possible for players to understand and make use of very easy-to-understand GUI menus. Almost everything is configurable to fit your server.
