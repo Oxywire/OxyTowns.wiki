@@ -16,10 +16,10 @@
 - [**Permissions Nodes**](TODO)
 
 
-### Support
+## Support
 - [**Issues**](https://github.com/Oxywire/Kingdoms/issues)
 - [**Discord**](https://github.com/Oxywire/Kingdoms/wiki)
 
 
-### Update Log
+## Update Log
 - [**Updates**](link to gist)
