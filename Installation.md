@@ -8,7 +8,7 @@ You will need the following plugins for Kingdoms to work:
 - [Vault](https://github.com/MilkBowl/Vault)
 - An economy plugin that uses Vault such as Essentials, CMI, etc
 
-## Kingdoms
+## Installing Kingdoms
 1. Stop your server entirely.
 2. Build or Download the plugin
 > If you are a developer:
