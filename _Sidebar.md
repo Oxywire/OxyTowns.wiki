@@ -14,6 +14,7 @@
 ## References
 - [**Commands**](https://github.com/Oxywire/oxytowns/wiki/commands)
 - [**Permissions Nodes**](https://github.com/Oxywire/oxytowns/wiki/permissions)
+- [**API**](https://github.com/Oxywire/oxytowns/wiki/api)
 
 
 ## Support
