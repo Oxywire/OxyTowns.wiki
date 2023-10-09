@@ -1,1 +1,1 @@
-Need more help? [Join our Discord server](https://discord.gg/dah4HTtBzn) for more support!
+Need more help? [Join our Discord server](https://discord.oxywire.com/) for more support!
