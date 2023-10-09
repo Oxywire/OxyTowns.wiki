@@ -1,4 +1,4 @@
-Make sure to not skip any steps to successfully install the Kingdoms plugin.
+Make sure to not skip any steps to successfully install the OxyTowns plugin.
 
 ## Dependencies
 You need to run [PaperMC](https://papermc.io/) or a fork of Paper.
