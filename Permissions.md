@@ -5,7 +5,7 @@
 
 ## Staff Permissions
 **DO NOT GIVE THESE TO YOU PLAYERS!**
-- **kingdoms.admin** - Allows admins to use /ta. This includes;
+- **kingdoms.admin** - Allows admins to use **/ta**. This includes;
   - /ta stats
   - /ta unclaim
   - /ta town <town> add/remove <player>
