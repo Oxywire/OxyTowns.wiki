@@ -1,23 +1,23 @@
-# Kingdoms
-- [**Home**](https://github.com/Oxywire/Kingdoms/wiki)
+# OxyTowns
+- [**Home**](https://github.com/Oxywire/oxytowns/wiki)
 
 
 ## Setup
-- [**Installation**](https://github.com/Oxywire/Kingdoms/wiki/installation)
-- [**Configuration**](https://github.com/Oxywire/Kingdoms/wiki/configuration)
-  - [**config.yml**](https://github.com/Oxywire/Kingdoms/wiki/config.yml)
-  - [**menus.yml**](https://github.com/Oxywire/Kingdoms/wiki/menus.yml)
-  - [**messages.yml**](https://github.com/Oxywire/Kingdoms/wiki/messages.yml)
-- [**Updating**](https://github.com/Oxywire/Kingdoms/wiki/updating)
+- [**Installation**](https://github.com/Oxywire/oxytowns/wiki/installation)
+- [**Configuration**](https://github.com/Oxywire/oxytowns/wiki/configuration)
+  - [**config.yml**](https://github.com/Oxywire/oxytowns/wiki/config.yml)
+  - [**menus.yml**](https://github.com/Oxywire/oxytowns/wiki/menus.yml)
+  - [**messages.yml**](https://github.com/Oxywire/oxytowns/wiki/messages.yml)
+- [**Updating**](https://github.com/Oxywire/oxytowns/wiki/updating)
 
 
 ## References
-- [**Commands**](https://github.com/Oxywire/Kingdoms/wiki/commands)
-- [**Permissions Nodes**](https://github.com/Oxywire/Kingdoms/wiki/permissions)
+- [**Commands**](https://github.com/Oxywire/oxytowns/wiki/commands)
+- [**Permissions Nodes**](https://github.com/Oxywire/oxytowns/wiki/permissions)
 
 
 ## Support
-- [**Issues**](https://github.com/Oxywire/Kingdoms/issues)
+- [**Issues**](https://github.com/Oxywire/oxytowns/issues)
 - [**Discord**](https://discord.gg/dah4HTtBzn)
 
 
