@@ -10,6 +10,6 @@ Make sure not to skip any steps to successfully update the OxyTowns plugin.
   - Download the latest version of the plugin on BuiltByBit.
 4. Read the [Update Log](gist link) to see what's new.
     - The update log will notify you of changes made to the config files.
-    - You do not have to redo your config every time you update Kingdoms.
+    - You do not have to redo your config every time you update OxyTowns.
 5. Make changes to the newly added config options if any.
 6. Start Your server. The plugin should now be up to date.
