@@ -1,4 +1,4 @@
-Make sure to not skip any steps to successfully update the Kingdoms plugin.
+Make sure not to skip any steps to successfully update the OxyTowns plugin.
 
 # Update Instructions
 1. Stop your server entirely.
@@ -12,4 +12,4 @@ Make sure to not skip any steps to successfully update the Kingdoms plugin.
     - The update log will notify you of changes made to the config files.
     - You do not have to redo your config every time you update Kingdoms.
 5. Make changes to the newly added config options if any.
-6. Start Your server. The plugin should now be up top date.
+6. Start Your server. The plugin should now be up to date.
