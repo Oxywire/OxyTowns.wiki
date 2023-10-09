@@ -31,4 +31,18 @@ Town commands can be accessed with both **/town** and **/t** for easier access.
 <br>
 
 ## Admin Commands
-- soon tm
+- **/ta bypass** - This allows admins to bypass claim protections.
+- **/ta reload** - Reloads the configuration files.
+- **/ta stats** - This will show some basic statistics about the plugin. Ex, Amount of towns, amount of upkeep, amount of outposts, etc
+- **/ta unclaim** - Force unclaim the chunk you're standing in.
+- **/ta upkeep** - Force Upkeep collection.
+- **/ta town <town> add/remove <player>** - Add/remove a player to a town.
+- **/ta town <town> bank balance** - Check a town balance.
+- **/ta town <town> bank deposit/withdraw <amount>** - Deposit or Withdraw money from a town bank.
+- **/ta town <town> claim** - Force claim a chunk for a town.
+- **/ta town <town> claims** - List every single chunk a town has claimed.
+- **/ta town <town> outposts** - List all outposts a town has claimed.
+- **/ta town <town> setmayor <player>** - Set a new mayor of a town.
+- **/ta town <town> vault <number>** - Open a specific town vault.
+- **/ta town <town> rename <town-name>** - Rename a town.
+- **/ta town <town> disband** - Disband a town.
