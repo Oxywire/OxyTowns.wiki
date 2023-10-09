@@ -22,12 +22,12 @@ public class MyPlugin extends JavaPlugin implements Listener {
 
     @Override
     public void onEnable() {
-	    this.getServer().getPluginManager().registerEvents(this, this);
+        this.getServer().getPluginManager().registerEvents(this, this);
     }
 
 	@EventHandler
 	public void onTownPlayerBan(TownPlayerBanEvent event) {
-		this.getSLF4JLogger().info("{} was banned from {}", event.getOfflinePlayer().getName(), event.getTown().getName());
+            this.getSLF4JLogger().info("{} was banned from {}", event.getOfflinePlayer().getName(), event.getTown().getName());
 	}
 }
 ```
