@@ -25,10 +25,10 @@ public class MyPlugin extends JavaPlugin implements Listener {
         this.getServer().getPluginManager().registerEvents(this, this);
     }
 
-	@EventHandler
-	public void onTownPlayerBan(TownPlayerBanEvent event) {
-            this.getSLF4JLogger().info("{} was banned from {}", event.getOfflinePlayer().getName(), event.getTown().getName());
-	}
+    @EventHandler
+    public void onTownPlayerBan(TownPlayerBanEvent event) {
+        this.getSLF4JLogger().info("{} was banned from {}", event.getOfflinePlayer().getName(), event.getTown().getName());
+    }
 }
 ```
 
