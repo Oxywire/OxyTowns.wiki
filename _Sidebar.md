@@ -19,7 +19,7 @@
 
 ## Support
 - [**Issues**](https://github.com/Oxywire/oxytowns/issues)
-- [**Discord**](https://discord.gg/dah4HTtBzn)
+- [**Discord**](https://discord.oxywire.com/)
 
 
 ## Update Log
