@@ -1,7 +1,7 @@
 ## Town Commands
 Town commands can be accessed with both **/town** and **/t** for easier access.
 
-- **/t create** - Creates a new town.
+- **/t create <name>** - Creates a new town.
 - **/t** - Open town menu.
 - **/t setspawn** - Set the towns spawn location.
 - **/t spawn** - Teleport to your town spawn.
@@ -13,7 +13,7 @@ Town commands can be accessed with both **/town** and **/t** for easier access.
 - **/t deposit/withdraw <amount>** - Deposits/withdraw money into/from the town bank.
 - **/t ban/unban <player> <reason>** - Bans/unbans a player from your town.
 - **/t join/leave** - Join the specified town or leave the one you are in.
-- **/t rename** - Rename a town.
+- **/t rename <name>** - Rename a town.
 - **/t setmayor <player>** - Transfers ownership to another player in your town.
 - **/t disband** - Deletes your town.
 - **/t here** - Shows information about the town you are standing in.
