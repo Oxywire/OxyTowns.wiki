@@ -1,4 +1,4 @@
-```
+```yml
 paged:
   PlotPermsMenu:
     first-element-slot: 9
