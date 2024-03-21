@@ -1,11 +1,14 @@
 ```
 # This is how much it costs for a town to claim a chunk.
 claim-price: 150.0
+
 # This is how much it costs for a town to claim an outpost.
 outpost-price: 50000.0
+
 # This is the max chunk radius players can claim using /t claim <radius>.
 # Setting this to 3 means that a 7x7 (total of 49 chunks) can be claimed at once.
 max-claim-radius: 3
+
 # This command will be executed in console when a player is banned from a town.
 # Keeping it to "spawn <player>" ensures that the banned player is teleported out of the town.
 ban-console-command: spawn <player>
@@ -241,5 +244,6 @@ town-chat:
   enabled: true
   # This is the format of the town chat message.
   format: "<green>[Town] <white><sender>: <gray><message>"
+
 
 ```
