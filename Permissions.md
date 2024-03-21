@@ -4,7 +4,7 @@
 - **oxytowns.create.town** - Allows players to make a new town.
 
 ## Staff Permissions
-**DO NOT GIVE THESE TO YOU PLAYERS!**
+**DO NOT GIVE THESE TO YOUR PLAYERS!**
 - **oxytowns.admin** - Allows admins to use **/ta**. This includes;
   - /ta stats
   - /ta unclaim
