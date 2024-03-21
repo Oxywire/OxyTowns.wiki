@@ -8,6 +8,7 @@
   - [**config.yml**](https://github.com/Oxywire/oxytowns/wiki/config.yml)
   - [**menus.yml**](https://github.com/Oxywire/oxytowns/wiki/menus.yml)
   - [**messages.yml**](https://github.com/Oxywire/oxytowns/wiki/messages.yml)
+  - [**Placeholders**](https://github.com/Oxywire/oxytowns/wiki/placeholders)
 - [**Updating**](https://github.com/Oxywire/oxytowns/wiki/updating)
 
 
