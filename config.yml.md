@@ -1,4 +1,4 @@
-```
+```yml
 # This is how much it costs for a town to claim a chunk.
 claim-price: 150.0
 
