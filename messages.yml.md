@@ -1,33 +1,32 @@
 ```
-action-cancelled: <red>You have cancelled this action.
-invalid-name: <red>Your town or plot name may only contain A-Z and 0-9 characters.
+action-cancelled: "<red>You have cancelled this action."
+invalid-name: "<red>Your town or plot name may only contain A-Z and 0-9 characters."
 now-entering-wilderness:
-  action-bar: '<gold><bold>Now entering: <red>Wilderness'
+  action-bar: "<gold><bold>Now entering: <red>Wilderness"
 now-entering-town:
-  action-bar: '<gold><bold>Now entering: <yellow><town>'
-bypass-on: <gold>You have toggled town bypass <green>on<gold>.
-bypass-off: <gold>You have toggled town bypass <red>off<gold>.
+  action-bar: "<gold><bold>Now entering: <yellow><town>"
+bypass-on: "<gold>You have toggled town bypass <green>on<gold>."
+bypass-off: "<gold>You have toggled town bypass <red>off<gold>."
 town:
-  no-town: <red>You're not in a town.
-  already-member: <red>You're already in a town.
-  not-owner: <red>You must be the town mayor to do this.
-  not-found: <red>That player is invalid. Have they joined this server before?
-  invalid-name: <red>Please put a valid MC username.
-  creation-no-permission: <red>You do not have permission to create a town.
-  creation-name-already-exists: <yellow><name> <red>already exists. Please pick another name.
+  no-town: "<red>You're not in a town."
+  already-member: "<red>You're already in a town."
+  not-owner: "<red>You must be the town mayor to do this."
+  not-found: "<red>That player is invalid. Have they joined this server before?"
+  invalid-name: "<red>Please put a valid MC username."
+  creation-no-permission: "<red>You do not have permission to create a town."
+  creation-name-already-exists: "<yellow><name> <red>already exists. Please pick another name."
   creation-town-created:
-    message: <gold>Town <yellow><name> <gold>has been created by <yellow><player><gold>.
+    message: "<gold>Town <yellow><name> <gold>has been created by <yellow><player><gold>."
     sound:
       key: entity.ui.toast.challenge_complete
       volume: 1.0
       pitch: 1.0
   success-title:
     title:
-      title: <gold>Success!
-      sub-title: <white>You established a town.
-  towny-map-header: '<yellow><st>                                <gold></st><bold> Town Map
-      <yellow><st>                                '
-  towny-map-footer: '<yellow><st>                                                                                '
+      title: "<gold>Success!"
+      sub-title: "<white>You established a town."
+  towny-map-header: "<yellow><st>                                <gold></st><bold> Town Map<yellow><st>                                "
+  towny-map-footer: "<yellow><st>                                                                                "
   town-disband-confirm: |
     <gray>
     <gray>              <gold><st>               <gold></st><bold> Town Disband <gold><st>               <reset>
@@ -37,26 +36,26 @@ town:
     <gray><italic>                          Please make a choice.
     <gray>                        <click:run_command:/t cancel><red><bold>[Cancel]</click>     <click:run_command:/t disband confirm><green><bold>[Confirm]</click>
     <gray>                 <gold><st>                                             <reset>
-  town-disband-success: <red>The town of <yellow><town><red> fell into ruins.
-  error-player-already-in-town: <yellow><player> <red>is already in a town.
-  error-player-already-invited: <yellow><player> <red>is already invited.
-  broadcast-player-invited: <yellow><player> <gold>has been invited to the town.
-  error-member-upgrade-needed: <red>Maximum amount of residents reached. Buy town upgrades if you need more.
-  error-no-permission-invite: <red>You are not allowed to invite members.
-  broadcast-member-joined: <yellow><player> <gold>joined the town.
-  broadcast-member-leave: <yellow><player> <gold>left the town.
-  not-member: <yellow><player> <red>is not a member of your town.
-  cant-kick-mayor: <red>You can't kick the town mayor.
-  kick-success: <yellow><player> <red>has been kicked from the town.
-  no-permission-kick: <red>You are not allowed to kick someone.
-  rename-broadcast: <gold>Town has been renamed to <yellow><new-name><gold>.
-  rename-no-permission: <red>You are not allowed to rename your town.
-  settings-no-permission: <red>You are not allowed to manage town settings.
-  chunk-not-claimed: <red>You've not claimed this chunk.
-  spawn-set: <gold>Successfully set town spawn.
-  no-permission-spawn-set: <red>You are not allowed to set your town spawn.
-  no-permission-claim: <red>You are not allowed to claim/unclaim chunks.
-  not-valid-claim: <red>This is an invalid town.
+  town-disband-success: "<red>The town of <yellow><town><red> fell into ruins."
+  error-player-already-in-town: "<yellow><player> <red>is already in a town."
+  error-player-already-invited: "<yellow><player> <red>is already invited."
+  broadcast-player-invited: "<yellow><player> <gold>has been invited to the town."
+  error-member-upgrade-needed: "<red>Maximum amount of residents reached. Buy town upgrades if you need more."
+  error-no-permission-invite: "<red>You are not allowed to invite members."
+  broadcast-member-joined: "<yellow><player> <gold>joined the town."
+  broadcast-member-leave: "<yellow><player> <gold>left the town."
+  not-member: "<yellow><player> <red>is not a member of your town."
+  cant-kick-mayor: "<red>You can't kick the town mayor."
+  kick-success: "<yellow><player> <red>has been kicked from the town."
+  no-permission-kick: "<red>You are not allowed to kick someone."
+  rename-broadcast: "<gold>Town has been renamed to <yellow><new-name><gold>."
+  rename-no-permission: "<red>You are not allowed to rename your town."
+  settings-no-permission: "<red>You are not allowed to manage town settings."
+  chunk-not-claimed: "<red>You've not claimed this chunk."
+  spawn-set: "<gold>Successfully set town spawn."
+  no-permission-spawn-set: "<red>You are not allowed to set your town spawn."
+  no-permission-claim: "<red>You are not allowed to claim/unclaim chunks."
+  not-valid-claim: "<red>This is an invalid town."
   view-town-chunk: |
     <c:#ff9f30><b>|</b><st>                                                            </st>
     <c:#ff9f30><b>|</b>  <c:#f7d3a3>
@@ -70,16 +69,16 @@ town:
     <c:#ff9f30><b>|</b>  <c:#f7d3a3>and pays <white>$<upkeep> <c:#f7d3a3>in taxes.
     <c:#ff9f30><b>|</b>  <c:#f7d3a3>
     <c:#ff9f30><b>|</b><st>                                                            </st>
-  no-permission-teleport: <red>This town is private and you can't teleport here.
-  no-spawn-set: <red>No home has been set.
-  broadcast-promotion: <yellow><player> <gold>has been demoted to <yellow><role><gold>.
-  broadcast-demotion: <yellow><player> <gold>has been promoted to <yellow><role><gold>.
-  not-online: <red>Player is not online.
-  trust-added: <yellow><player> <gold>has been added to the town trust list.
-  trust-removed: <yellow><player> <gold>has been removed from the town trust list.
-  cant-trust-them: <red>You can't trust members of your town.
-  no-permission-trust: <red>You are not allowed to manage town trust.
-  already-mayor: <red>That player is already the town mayor.
+  no-permission-teleport: "<red>This town is private and you can't teleport here."
+  no-spawn-set: "<red>No home has been set."
+  broadcast-promotion: "<yellow><player> <gold>has been demoted to <yellow><role><gold>."
+  broadcast-demotion: "<yellow><player> <gold>has been promoted to <yellow><role><gold>."
+  not-online: "<red>Player is not online."
+  trust-added: "<yellow><player> <gold>has been added to the town trust list."
+  trust-removed: "<yellow><player> <gold>has been removed from the town trust list."
+  cant-trust-them: "<red>You can't trust members of your town."
+  no-permission-trust: "<red>You are not allowed to manage town trust."
+  already-mayor: "<red>That player is already the town mayor."
   town-transfer-mayor-confirm: |
     <gray>
     <gray>         <gold><st>               </st><gold><bold> Transfer Mayorship <gold><st>               <reset>
@@ -89,16 +88,16 @@ town:
     <gray><italic>                          Please make a choice.
     <gray>                        <click:run_command:/t cancel><red><bold>[Cancel]</click>     <click:run_command:/t setmayor <player> confirm><green><bold>[Accept]</click>
     <gray>                 <gold><st>                                             <reset>
-  town-transfer-mayor-success: <yellow><player> <gold>is now the mayor of the town.
+  town-transfer-mayor-success: "<yellow><player> <gold>is now the mayor of the town."
   plot:
     type:
-      set-type-no-permission: <red>You are not allowed to change this plot type.
-      type-changed: <gold>You changed this plot to <yellow><type><gold>.
+      set-type-no-permission: "<red>You are not allowed to change this plot type."
+      type-changed: "<gold>You changed this plot to <yellow><type><gold>."
     member:
-      not-member: <yellow><player> <red>is not a member of the town.
-      success: <yellow><player> <gold>was added to this plot.
-      added: <yellow><player> <gold>added you to a plot.
-      already-member: <yellow><player> <red>is already a member of this plot.
+      not-member: "<yellow><player> <red>is not a member of the town."
+      success: "<yellow><player> <gold>was added to this plot."
+      added: "<yellow><player> <gold>added you to a plot."
+      already-member: "<yellow><player> <red>is already a member of this plot."
     help-message: |
       <c:#ff9f30><b>|</b><st>                                                            </st>
       <c:#ff9f30><b>|</b>  <c:#f7d3a3>
@@ -115,16 +114,16 @@ town:
       <c:#ff9f30><b>|</b>     <c:#f7d3a3>Arena <gray>- <white>Allow <u>ALL</u> players to pvp.
       <c:#ff9f30><b>|</b>  <c:#f7d3a3>
       <c:#ff9f30><b>|</b><st>                                                            </st>
-    not-claimed: <red>No members have been assigned to this plot.
+    not-claimed: "<red>No members have been assigned to this plot."
     enter:
-      action-bar: '<gold>Now entering: <yellow><plot> <gray>[<type>]'
-    no-permission-assign: <red>You are not allowed to assign members to plots.
-    evicted: <yellow><player> <red>evicted from the plot.
-    evicted-no-permission: <red>You are not allowed to evict members from plots.
-    rename-no-permission: <red>You are not allowed to rename the plot.
-    manage-no-permission: <red>You are not allowed to manage this plot.
-    rename-success: <gold>Renamed plot to <yellow><name><gold>.
-    is-not-plot: <red>This is not a plot.
+      action-bar: "<gold>Now entering: <yellow><plot> <gray>[<type>]"
+    no-permission-assign: "<red>You are not allowed to assign members to plots."
+    evicted: "<yellow><player> <red>evicted from the plot."
+    evicted-no-permission: "<red>You are not allowed to evict members from plots."
+    rename-no-permission: "<red>You are not allowed to rename the plot."
+    manage-no-permission: "<red>You are not allowed to manage this plot."
+    rename-success: "<gold>Renamed plot to <yellow><name><gold>."
+    is-not-plot: "<red>This is not a plot."
     plot-info: |
       <c:#ff9f30><b>|</b><st>                                                            </st>
       <c:#ff9f30><b>|</b>  <c:#f7d3a3>
@@ -135,22 +134,22 @@ town:
       <c:#ff9f30><b>|</b>  <c:#f7d3a3>Members: <white><members>
       <c:#ff9f30><b>|</b>  <c:#f7d3a3>
       <c:#ff9f30><b>|</b><st>                                                            </st>
-    here-delimiter: <gray>, <yellow>
+    here-delimiter: "<gray>, <yellow>"
   claim:
-    claim-success: <gold>You successfully claimed <yellow><claims> chunk(s) <gold>for <yellow>$<price><gold>.
-    chunk-already-claimed: <red>This chunk is already claimed.
-    town-near: <red>There's already another town within 5 chunks. Move a bit further away.
-    error-connected-claims: <red>Your claims must be connected.
-    error-protected-claim: <red>You can't claim this area.
-    error-upgrade-required: <red>Maximum amount of claimed chunks reached. Buy town upgrades if you need more.
-    error-blacklisted-world: <red>You can't claim in this world.
-    error-cannot-afford-claim: <red>Your town can't afford this. Deposit money using <yellow>/t deposit <amount><red>.
-    error-over-max-radius: <red>The maximum radius allowed is <yellow><max><red>.
-    error-zero-input: <red>Please use <yellow>/t claim <red>to claim the current chunk you are standing in.
-    error-negative-input: <red>Please specify a positive number for the radius to claim.
+    claim-success: "<gold>You successfully claimed <yellow><claims> chunk(s) <gold>for <yellow>$<price><gold>."
+    chunk-already-claimed: "<red>This chunk is already claimed."
+    town-near: "<red>There's already another town within 5 chunks. Move a bit further away."
+    error-connected-claims: "<red>Your claims must be connected."
+    error-protected-claim: "<red>You can't claim this area."
+    error-upgrade-required: "<red>Maximum amount of claimed chunks reached. Buy town upgrades if you need more."
+    error-blacklisted-world: "<red>You can't claim in this world."
+    error-cannot-afford-claim: "<red>Your town can't afford this. Deposit money using <yellow>/t deposit <amount><red>."
+    error-over-max-radius: "<red>The maximum radius allowed is <yellow><max><red>."
+    error-zero-input: "<red>Please use <yellow>/t claim <red>to claim the current chunk you are standing in."
+    error-negative-input: "<red>Please specify a positive number for the radius to claim."
   unclaim:
-    not-claimed: <red>This area isn't claimed.
-    unclaim-success: <red>Chunk unclaimed.
+    not-claimed: "<red>This area isn't claimed."
+    unclaim-success: "<red>Chunk unclaimed."
     confirm-home-block-unclaim: |
       <gray>
       <gray>              <gold><st>               </st><gold><bold> Town Unclaim <gold><st>               <reset>
@@ -160,7 +159,7 @@ town:
       <gray><italic>                          Please make a choice.
       <gray>                        <click:run_command:/t cancel><red><bold>[Cancel]</click>     <click:run_command:/t unclaim confirm><green><bold>[Confirm]</click>
       <gray>                 <gold><st>                                             <reset>
-    chunk-linked-outpost: <red>You can not unclaim this chunk because it is linked to an outpost.
+    chunk-linked-outpost: "<red>You can not unclaim this chunk because it is linked to an outpost."
     unclaim-confirm: |
       <gray>
       <gray>              <gold><st>               </st><gold><bold> Town Unclaim <gold><st>               <reset>
@@ -171,36 +170,36 @@ town:
       <gray>                        <click:run_command:/t cancel><red><bold>[Cancel]</click>     <click:run_command:/t unclaim confirm><green><bold>[Confirm]</click>
       <gray>                 <gold><st>
   bank:
-    error-cannot-afford: <red>Your town can't afford this.
-    error-withdraw-not-allowed: <red>You are not allowed to withdraw money from your town bank.
-    deposit-successful: <yellow><player> <gold>has deposited <yellow>$<amount><gold> into the town bank.
-    withdraw-successful: <yellow><player> <gold>has withdrawn <yellow>$<amount> <gold>from the town bank.
+    error-cannot-afford: "<red>Your town can't afford this."
+    error-withdraw-not-allowed: "<red>You are not allowed to withdraw money from your town bank."
+    deposit-successful: "<yellow><player> <gold>has deposited <yellow>$<amount><gold> into the town bank."
+    withdraw-successful: "<yellow><player> <gold>has withdrawn <yellow>$<amount> <gold>from the town bank."
   outpost:
-    claim-successful: <yellow><town> <gold>successfully claimed this outpost.
-    upgrade-required: <red>Maximum amount of outposts reached. Buy town upgrades if you need more.
-    no-permission-claim: <red>You are not allowed to claim an outpost.
+    claim-successful: "<yellow><town> <gold>successfully claimed this outpost."
+    upgrade-required: "<red>Maximum amount of outposts reached. Buy town upgrades if you need more."
+    no-permission-claim: "<red>You are not allowed to claim an outpost."
   upgrade:
-    unlocked-already: <gold>You've already unlocked this.
-    cannot-afford: <red>Your town can't afford this unlock. <red>(<price>)
-    unlock-first: <red>Unlock <yellow><tier> <red>first.
-    upgraded: <gold>Successfully upgraded <yellow><upgrade> <green>to <yellow><tier> <green>for <yellow><price><green>.
-    no-permission: <red>You don't have permission to upgrade your town.
+    unlocked-already: "<gold>You've already unlocked this."
+    cannot-afford: "<red>Your town can't afford this unlock. <red>(<price>)"
+    unlock-first: "<red>Unlock <yellow><tier> <red>first."
+    upgraded: "<gold>Successfully upgraded <yellow><upgrade> <green>to <yellow><tier> <green>for <yellow><price><green>."
+    no-permission: "<red>You don't have permission to upgrade your town."
   vault:
-    no-open-permission: <red>You don't have permission to open the Town Vault.
-    invalid-number: <red>That is not a valid Vault number. Please try again!
+    no-open-permission: "<red>You don't have permission to open the Town Vault."
+    invalid-number: "<red>That is not a valid Vault number. Please try again!"
   ban:
-    already-banned: <red>That user is already banned from your town.
-    no-permission: <red>You don't have permission to ban users from your town.
-    target-in-town: <red>You can't ban town members.
-    broadcast-ban: <yellow><player> <red>is now banned from your town.
-    invalid-reason: <red>Please keep your ban reason to under 20 characters.
+    already-banned: "<red>That user is already banned from your town."
+    no-permission: "<red>You don't have permission to ban users from your town."
+    target-in-town: "<red>You can't ban town members."
+    broadcast-ban: "<yellow><player> <red>is now banned from your town."
+    invalid-reason: "<red>Please keep your ban reason to under 20 characters."
   unban:
-    not-banned: <red>That player is not banned.
-    no-permission: <red>You don't have permission to unban users from your town.
-    broadcast-unban: <yellow><player> <gold>is now unbanned from your town.
+    not-banned: "<red>That player is not banned."
+    no-permission: "<red>You don't have permission to unban users from your town."
+    broadcast-unban: "<yellow><player> <gold>is now unbanned from your town."
 player:
-  error-cannot-afford-deposit: <red>You don't have enough money to deposit <yellow>$<amount><red>.
-  town-invited-expired: <red>Your invite from <yellow><town> <red>has expired.
+  error-cannot-afford-deposit: "<red>You don't have enough money to deposit <yellow>$<amount><red>."
+  town-invited-expired: "<red>Your invite from <yellow><town> <red>has expired."
   town-join-confirmation: |
     <gray>
     <gray>              <gold><st>               </st><gold><bold> Town Invite <gold><st>               <reset>
@@ -210,32 +209,32 @@ player:
     <gray><italic>                          Please make a choice.
     <gray>                        <click:run_command:/t cancel><red><bold>[Cancel]</click>     <click:run_command:/t join <town>><green><bold>[Accept]</click>
     <gray>                 <gold><st>                                             <reset>
-  already-in-town: <red>You're already in a town.
-  invalid-town: <red>That's not a valid town.
-  not-invited: <red>You're not invited to this town.
-  full-town: <red>This town is full. Come back later.
-  mayor-cannot-leave: <red>Town mayors can't leave their town.
-  successfully-left: <red>You left your town.
-  kicked-from-town: <red>You have been kicked from the town.
-  cant-kick-self: <red>You can't kick yourself.
-  banned-from-town: <yellow><player> <red>banned you from their town <yellow><town><red>.
+  already-in-town: "<red>You're already in a town."
+  invalid-town: "<red>That's not a valid town."
+  not-invited: "<red>You're not invited to this town."
+  full-town: "<red>This town is full. Come back later."
+  mayor-cannot-leave: "<red>Town mayors can't leave their town."
+  successfully-left: "<red>You left your town."
+  kicked-from-town: "<red>You have been kicked from the town."
+  cant-kick-self: "<red>You can't kick yourself."
+  banned-from-town: "<yellow><player> <red>banned you from their town <yellow><town><red>."
   banned-warning-title:
     title:
-      title: <dark_red>(<red>!<dark_red>) <red>Banned <dark_red>(<red>!<dark_red>)
-      sub-title: <red>You're banned from that town.
-  unban-message: <gold>You've been unbanned from <yellow><town><gold>.
-  cant-do-that-command-in-this-plot-type: <red>You can't do that command in this <type> plots.
-  you-were-trusted: <gold>You were trusted in <yellow><town><gold>.
-  you-were-untrusted: <gold>You were untrusted in <yellow><town><gold>.
-  you-are-now-the-mayor: <gold>You are now the mayor of <yellow><town><gold>.
+      title: "<dark_red>(<red>!<dark_red>) <red>Banned <dark_red>(<red>!<dark_red>)"
+      sub-title: "<red>You're banned from that town."
+  unban-message: "<gold>You've been unbanned from <yellow><town><gold>."
+  cant-do-that-command-in-this-plot-type: "<red>You can't do that command in this <type> plots."
+  you-were-trusted: "<gold>You were trusted in <yellow><town><gold>."
+  you-were-untrusted: "<gold>You were untrusted in <yellow><town><gold>."
+  you-are-now-the-mayor: "<gold>You are now the mayor of <yellow><town><gold>."
 admin:
   town:
-    player-in-town: <red>That player is already in a town.
-    player-not-in-town: <red>That player is not in a town.
-    player-is-mayor: <red>This user is the mayor of a town already. Try disbanding it first.
-    player-force-added: <red>You've added <yellow><player> <red>to <yellow><town><red>.
-    player-force-removed: <red>You've removed <yellow><player> <red>from <yellow><town><red>.
-    player-force-mayor: <yellow><player> <red>is now the new mayor of <yellow><town><red>.
+    player-in-town: "<red>That player is already in a town."
+    player-not-in-town: "<red>That player is not in a town."
+    player-is-mayor: "<red>This user is the mayor of a town already. Try disbanding it first."
+    player-force-added: "<red>You've added <yellow><player> <red>to <yellow><town><red>."
+    player-force-removed: "<red>You've removed <yellow><player> <red>from <yellow><town><red>."
+    player-force-mayor: "<yellow><player> <red>is now the new mayor of <yellow><town><red>."
     disband-warning: |
       <gray>
       <gray>              <gold><st>               </st><gold><bold> Town Disband <gold><st>               <reset>
@@ -245,16 +244,16 @@ admin:
       <gray><italic>                          Please make a choice.
       <gray>                        <click:run_command:/t cancel><red><bold>[Cancel]</click>     <click:run_command:/ta town disband <town> confirm><green><bold>[Confirm]</click>
       <gray>                 <gold><st>                                             <reset>
-    disband-success: <red>You've disbanded the town of <yellow><town><red>.
+    disband-success: "<red>You've disbanded the town of <yellow><town><red>."
     bank:
-      added: <red>You've added <yellow>$<amount> <red>to <yellow><town>'s <red>bank. (New balance is <yellow>$<balance><red>)
-      balance: <yellow><town> <gold>has a balance of <yellow>$<balance><gold>.
-      set: <red>You've set <yellow><town>'s <red>balance to <yellow>$<balance><red>.
-      not-enough: <red>This town does not have enough money to take from their bank.
-      removed: <red>You've removed <yellow>$<amount> <red>from <yellow><town>'s <red>bank. (New balance is <yellow>$<balance><red>)
-    chunk-already-claimed: <red>This chunk is already claimed by <town>.
-    chunk-claim-success: <red>You've claimed this chunk for <yellow><town><red>.
-    chunk-unclaim-success: <red>You've unclaimed this chunk for <yellow><town><red>.
+      added: "<red>You've added <yellow>$<amount> <red>to <yellow><town>'s <red>bank. (New balance is <yellow>$<balance><red>)"
+      balance: "<yellow><town> <gold>has a balance of <yellow>$<balance><gold>."
+      set: "<red>You've set <yellow><town>'s <red>balance to <yellow>$<balance><red>."
+      not-enough: "<red>This town does not have enough money to take from their bank."
+      removed: "<red>You've removed <yellow>$<amount> <red>from <yellow><town>'s <red>bank. (New balance is <yellow>$<balance><red>)"
+    chunk-already-claimed: "<red>This chunk is already claimed by <town>."
+    chunk-claim-success: "<red>You've claimed this chunk for <yellow><town><red>."
+    chunk-unclaim-success: "<red>You've unclaimed this chunk for <yellow><town><red>."
   stats: |
     <c:#ff9f30><b>|</b><st>                                                            </st>
     <c:#ff9f30><b>|</b>  <c:#f7d3a3>
@@ -273,16 +272,16 @@ tax:
     <gray>
     <dark_red>(<red>!<dark_red>) <red>A new day is here! Taxes and rent have been collected <dark_red>(<red>!<dark_red>)
     <gray>
-  town-disbanded: <red>The town of <yellow><town> <red>couldn''t afford to pay taxes.
+  town-disbanded: "<red>The town of <yellow><town> <red>couldn''t afford to pay taxes."
   collection-warning: |
     <gray>
     <dark_red>(<red>!<dark_red>) <red>Town taxes will be collected in <yellow><time> <red>minutes <dark_red>(<red>!<dark_red>)
     <gray>
 command-feedback:
-  argument-parse: <red>This is an invalid command argument.
-  command-execution: <red>An internal error occurred while attempting to perform this command.
-  invalid-command-sender: <red>Invalid command sender. You must be of type <red><value>
-  invalid-syntax: <red>This is an invalid command.
-  no-permission: <red>I'm sorry, but you do not have permission to perform this command.<br>Please contact the server administrators if you believe that this is an error.
+  argument-parse: "<red>This is an invalid command argument."
+  command-execution: "<red>An internal error occurred while attempting to perform this command."
+  invalid-command-sender: "<red>Invalid command sender. You must be of type <red><value>"
+  invalid-syntax: "<red>This is an invalid command."
+  no-permission: "<red>I'm sorry, but you do not have permission to perform this command.<br>Please contact the server administrators if you believe that this is an error."
 
 ```
