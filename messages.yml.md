@@ -1,4 +1,4 @@
-```
+```yml
 action-cancelled: "<red>You have cancelled this action."
 invalid-name: "<red>Your town or plot name may only contain A-Z and 0-9 characters."
 now-entering-wilderness:
