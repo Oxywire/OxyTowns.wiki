@@ -8,4 +8,4 @@ These placeholders can be used if you have [PlaceholderAPI](https://github.com/P
 - **%oxytowns.owner%** - Returns the mayor of your town.
 - **%oxytowns.member_count%** - Returns the amount of members in your town.
 - **%oxytowns.town_rank%** - Returns your town rank.
-- **%oxytowns_whereami%** - Returns the town at your current location. Returns "Wilderness" if no town is found.
+- **%oxytowns_whereami%** - Returns the town name at your current location. Returns "Wilderness" if no town is found.
