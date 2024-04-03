@@ -1,4 +1,54 @@
 ```yml
+# This is where dynamic elements start. Think about town members, outposts, or other things that have multiple entries
+# first-element-slot: 9
+
+# This is where dynamic elements start. Think about town members, outposts, or other things that have multiple entries
+# elements-per-page: 45
+
+# The name of the menu.
+# title: "Container Name"
+
+# Type of container.
+# A list can be found here; https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/inventory/InventoryType.html
+# type: CHEST
+
+# Which material should be used for the item?
+# A list can be found here; https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
+# material: LIME_DYE
+
+# CustomModelData can also be set in case you want custom textures.
+# custom-model-data: 50
+
+# The name of the item. 
+# display-name: "<c:#ff9f30>Senator"
+
+# The lore of the item.
+# lore:
+# - ""
+# - "<yellow>This is a line of lore."
+
+# The amount of rows a chest container should have.
+# rows: 6
+
+# Defines which slot the item goes in. Slots can be set individually or in ranges.
+# slots:
+# - 0-17
+# - 18
+
+# These items are purely decorative. 
+# decorator-elements:
+#   - material: GRAY_STAINED_GLASS_PANE
+#     display-name: "<gray> "
+#     slots:
+#     - 0-17
+#     - 18
+
+# set to decorator-elements: [] to disable.
+
+######################################
+# Start of the default configuration.
+######################################
+
 paged:
   PlotPermsMenu:
     first-element-slot: 9
