@@ -126,7 +126,7 @@ plots:
       - LLAMA
       - MAGMA_CUBE
       - MULE
-      - MUSHROOM_COW
+      - MOOSHROOM
       - OCELOT
       - PANDA
       - PARROT
@@ -148,7 +148,7 @@ plots:
       - SKELETON_HORSE
       - SLIME
       - SNIFFER
-      - SNOWMAN
+      - SNOW_GOLEM
       - SPIDER
       - SQUID
       - STRAY
