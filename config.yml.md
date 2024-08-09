@@ -183,6 +183,7 @@ plots:
 # These are the upgrades settings. This is where you can define how much you unlock and how much they cost.
 upgrades:
   CLAIMS:
+    display-name: "Claims"
     # The first number indicates the amount of claims. The second number indicates the cost of the upgrade.
     # "25: 500.0" means that you will unlock 25 claims for $500.
     25: 500.0
@@ -193,6 +194,7 @@ upgrades:
     750: 500000.0
     1000: 1000000.0
   MEMBERS:
+    display-name: "Members"
     # The first number indicates the amount of members. The second number indicates the cost of the upgrade.
     # "10: 500.0" means that you will unlock 10 total members for $500.
     10: 500.0
@@ -203,6 +205,7 @@ upgrades:
     150: 350000.0
     250: 500000.0
   VAULT_AMOUNT:
+    display-name: "Vault Amount"
     # The first number indicates the amount of vaults. The second number indicates the cost of the upgrade.
     # "2: 1000.0" means that you will unlock 2 total vaults for $1,000.
     2: 1000.0
@@ -213,6 +216,7 @@ upgrades:
     8: 50000.0
     9: 75000.0
   OUTPOSTS:
+    display-name: "Outposts"
     # The first number indicates the amount of vaults. The second number indicates the cost of the upgrade.
     # "1: 1000.0" means that you will unlock 2 total vaults for $1,000.
     1: 1000.0
@@ -222,6 +226,9 @@ upgrades:
     5: 25000.0
     6: 50000.0
     7: 100000.0
+
+# Whether PVP is allowed in wilderness. If this is set to false, PVP will only be allowed in arena plots.
+allow-pvp-in-wilderness: true
 
 # These are the worlds where players can NOT claim land.
 blacklisted-worlds:
