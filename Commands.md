@@ -19,8 +19,7 @@ Town commands can be accessed with both **/town** and **/t** for easier access.
 - **/t here** - Shows information about the town you are standing in.
 - **/t list** - Shows a list of all towns on the server.
 - **/t map** - Shows a map of claims.
-- **/tc** - Toggle your chat to town chat.
-- **/tc <message>** - Send a singular message to town chat. This will not toggle the channel.
+- **/tc <message>** - Send a message to town chat.
 <br>
 
 ## Plot Commands
